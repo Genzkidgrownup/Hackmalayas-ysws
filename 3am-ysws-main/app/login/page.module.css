@@ -1,0 +1,53 @@
+.ground {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--night);
+  background-image: radial-gradient(
+    900px 520px at 72% -10%,
+    rgba(229, 169, 60, 0.14),
+    transparent 62%
+  );
+}
+
+.center {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  padding: var(--s7) var(--s4);
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--s4);
+  width: 100%;
+  max-width: 420px;
+  padding: var(--s6);
+  text-align: center;
+  background: var(--surface);
+  border: 2.5px solid var(--edge);
+  border-radius: var(--wobble);
+  box-shadow: var(--drop);
+}
+
+.title {
+  font-size: 24px;
+  color: var(--cream);
+}
+
+.body {
+  font-size: 15px;
+  line-height: 1.6;
+  color: var(--soft);
+}
+
+.fine {
+  font-size: 13px;
+  color: var(--muted);
+}
+
+.full {
+  width: 100%;
+}

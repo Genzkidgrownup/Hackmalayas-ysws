@@ -1,0 +1,67 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s4);
+  max-width: 660px;
+}
+
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s4);
+}
+
+.trackOptions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s3);
+}
+
+.trackButton {
+  flex: 1 1 180px;
+  min-height: 48px;
+  padding: 12px 18px;
+  border: 1px solid var(--line);
+  border-radius: var(--r2);
+  background: #24202e;
+  color: #f4e9a2;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 140ms ease, color 140ms ease, border-color 140ms ease, transform 140ms ease;
+}
+
+.trackButton:hover {
+  border-color: #f3e58b;
+  background: #302a3b;
+  transform: translateY(-1px);
+}
+
+.trackButtonSelected {
+  border-color: #f3e58b;
+  background: #f3e58b;
+  color: #211a2b;
+  box-shadow: 0 3px 0 #9a8a4b;
+}
+
+.trackButton:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .trackButton {
+    transition: none;
+  }
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--s3);
+}
+
+.saved {
+  font-size: 13.5px;
+  color: var(--ok);
+}

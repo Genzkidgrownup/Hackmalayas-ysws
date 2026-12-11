@@ -1,0 +1,60 @@
+import Image from "next/image";
+import Link from "next/link";
+
+import { ButtonLink } from "@/components/ui/Button";
+import { SITE_NAV } from "@/lib/nav";
+
+import styles from "./SiteNav.module.css";
+
+export function SiteNav() {
+  return (
+    <header className={styles.header}>
+      <nav className={styles.nav}>
+        <Link href="/" className={styles.brand}>
+          <Image
+            src="/assets/peak-badge.png"
+            alt=""
+            width={34}
+            height={34}
+            unoptimized
+            priority
+          />
+          <span className={styles.wordmark}>Hackmalayas</span>
+        </Link>
+        <span className={styles.links}>
+          {SITE_NAV.map((item) => (
+            <Link key={item.href} href={item.href}>
+              {item.label}
+            </Link>
+          ))}
+          <a
+            href="https://rsvp.soon.it/hackmalayas"
+            target="_blank"
+            rel="noreferrer"
+          >
+            rsvp
+          </a>
+          <ButtonLink href="/login" variant="quiet">
+            sign in
+          </ButtonLink>
+        </span>
+      </nav>
+      <Link
+        href="https://hackclub.com/"
+        className={styles.flagLink}
+        aria-label="Hack Club"
+        target="_blank"
+        rel="noreferrer"
+      >
+        <Image
+          src="https://assets.hackclub.com/flag-standalone.svg"
+          alt="Hack Club"
+          width={28}
+          height={28}
+          className={styles.flag}
+          unoptimized
+        />
+      </Link>
+    </header>
+  );
+}

@@ -1,0 +1,49 @@
+.countdown,
+.complete {
+  display: grid;
+  gap: 8px;
+  width: fit-content;
+  margin: 22px auto 0;
+  padding: 12px 18px;
+  border: 2px solid var(--edge);
+  border-radius: var(--wobble-sm);
+  background: var(--surface);
+  box-shadow: var(--drop-quiet);
+  text-align: center;
+}
+
+.label,
+.complete span {
+  color: var(--muted);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.units {
+  display: flex;
+  justify-content: center;
+  gap: 14px;
+}
+
+.units span {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 3px;
+}
+
+.units strong {
+  font-size: 1.35rem;
+  font-variant-numeric: tabular-nums;
+  color: var(--lamp);
+}
+
+.units small {
+  color: var(--muted);
+}
+
+.complete strong {
+  font-size: 1.15rem;
+  color: var(--cream);
+}

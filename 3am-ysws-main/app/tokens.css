@@ -1,0 +1,65 @@
+:root {
+  --night: #faf4e8;
+  --surface: #fffdf7;
+  --raised: #f2e8d5;
+  --rule: #d9cbb6;
+  --edge: #2a2421;
+  --glow: #d49a6a;
+
+  --cream: #2a2421;
+  --soft: #524740;
+  --lilac: #2f5d50;
+  --muted: #7b6d61;
+
+  --lamp: #c94a38;
+  --orchid: #2d5a7b;
+  --blush: #8c4a27;
+  --chalk: #2a2421;
+  --lamp-bright: #b03a2a;
+  --on-lamp: #fffdf7;
+
+  --ok: #2e6b48;
+  --warn: #b3681e;
+  --bad: #b83a3a;
+  --info: #2d5a7b;
+
+  --display: var(--font-readex), ui-sans-serif, system-ui, sans-serif;
+  --body: var(--font-readex), ui-sans-serif, system-ui, sans-serif;
+  --hand: "Bradley Hand", "Segoe Print", "Chalkboard SE", "Comic Sans MS", cursive;
+  --wordmark: var(--font-wordmark), "Bradley Hand", "Chalkboard SE", cursive;
+  --data: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --t-hero: clamp(52px, 8vw, 92px);
+  --t-title: 34px;
+  --t-section: 26px;
+  --t-control: 17px;
+  --t-body: 17px;
+  --t-eyebrow: 13px;
+  --t-help: 13.5px;
+  --t-label: 13px;
+  --t-data: 12.5px;
+
+  --track-eyebrow: 1.8px;
+  --track-label: 1.4px;
+
+  --s1: 4px;
+  --s2: 8px;
+  --s3: 12px;
+  --s4: 16px;
+  --s5: 24px;
+  --s6: 32px;
+  --s7: 48px;
+  --s8: 72px;
+
+  --wobble: 14px 4px 16px 5px / 5px 14px 4px 16px;
+  --wobble-sm: 10px 3px 12px 4px / 4px 10px 3px 12px;
+  --radius-input: 8px 3px 9px 4px / 4px 8px 3px 9px;
+  --radius-pill: 999px;
+
+  --drop: 4px 4px 0 var(--edge);
+  --drop-quiet: 3px 3px 0 rgba(42, 36, 33, 0.16);
+  --tilt: -1.2deg;
+
+  --measure: 65ch;
+  --page: 780px;
+}

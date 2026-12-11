@@ -1,0 +1,36 @@
+.footer {
+  max-width: var(--page);
+  margin: var(--s7) auto 0;
+  padding: var(--s5) var(--s6) var(--s7);
+  border-top: 2px dashed var(--rule);
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s5);
+}
+
+.links a {
+  font-size: 15px;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.links a:hover {
+  color: var(--lamp);
+  text-decoration: underline;
+  text-decoration-style: wavy;
+}
+
+@media (max-width: 700px) {
+  .footer {
+    margin: var(--s6) var(--s4) 0;
+    padding: var(--s5) 0 var(--s6);
+  }
+
+  .links {
+    gap: var(--s4);
+  }
+}

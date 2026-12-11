@@ -1,0 +1,43 @@
+.list {
+  display: flex;
+  flex-direction: column;
+}
+
+.step {
+  display: flex;
+  gap: var(--s5);
+  padding: var(--s4) 0;
+  border-bottom: 1.5px dashed var(--rule);
+}
+
+.step:last-child {
+  border-bottom: none;
+}
+
+.number {
+  flex: none;
+  padding-top: 4px;
+  font-family: var(--hand);
+  font-weight: 700;
+  font-size: 18px;
+  color: var(--lamp);
+  letter-spacing: 0.5px;
+}
+
+.title {
+  font-size: 20px;
+  color: var(--cream);
+  margin-bottom: 4px;
+}
+
+.body {
+  font-size: 16px;
+  color: var(--soft);
+}
+
+.note {
+  display: block;
+  margin-top: 5px;
+  font-size: 14.5px;
+  color: var(--blush);
+}
